@@ -1,0 +1,32 @@
+{
+  "name": "galaxy-graph",
+  "version": "0.1.0",
+  "description": "Render your Obsidian vault as a fly-through 3D galaxy: notes are stars, folders are colors, the core is a black hole.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "typecheck": "tsc -noEmit -skipLibCheck"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "graph",
+    "3d",
+    "visualization"
+  ],
+  "author": "StressTestor",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/three": "^0.184.1",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.7.2",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "d3-force-3d": "^3.0.6",
+    "three": "0.184.0"
+  }
+}

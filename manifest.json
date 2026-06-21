@@ -1,0 +1,10 @@
+{
+  "id": "galaxy-graph",
+  "name": "Galaxy Graph",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Render your vault as a fly-through 3D galaxy: notes are stars, folders are colors, the galactic core is a black hole.",
+  "author": "StressTestor",
+  "authorUrl": "https://github.com/StressTestor",
+  "isDesktopOnly": true
+}
